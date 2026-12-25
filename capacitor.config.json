@@ -11,7 +11,7 @@
   },
   "android": {
     "allowMixedContent": false,
-    "backgroundColor": "#00723f",
+    "backgroundColor": "#ffffff",
     "webContentsDebuggingEnabled": false
   },
   "plugins": {
@@ -24,8 +24,8 @@
       "splashImmersive": true
     },
     "StatusBar": {
-      "style": "LIGHT",
-      "backgroundColor": "#00723f"
+      "style": "DARK",
+      "backgroundColor": "#ffffff"
     }
   }
 }
